@@ -13,6 +13,13 @@ This public repository collects feedback, bug reports and feature requests for J
 
 A GitHub account is required to submit feedback. Include the studio page, your device/browser and enough detail to reproduce a problem. Screenshots and short prompt examples help. Remove API keys, personal information and confidential material before posting: feedback here is public.
 
+## Advert Prompt Studio feedback
+
+Use this section for comments and improvements about the [Advert Prompt Studio website](https://advertstudio.jp226.com/).
+
+- [Report an Advert Prompt Studio bug](https://github.com/phantompants/jp226prints-prompt-studio/issues/new?template=advert_studio_bug.yml)
+- [Suggest an Advert Prompt Studio improvement](https://github.com/phantompants/jp226prints-prompt-studio/issues/new?template=advert_studio_improvement.yml)
+
 ## Studio pages
 
 Vehicle Studio; Character Studio; Scene & Video Studio; Voice Studio; Logo & Brand Studio; CapCut Template Finder; Charity Rally Theme Planner; 3D Print Studio; Workflow / ComfyUI Export; Projects & Prompt Lab; Free API & LLM Resources.
