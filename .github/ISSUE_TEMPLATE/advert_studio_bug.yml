@@ -1,0 +1,27 @@
+name: Advert Prompt Studio bug report
+description: Report an issue with the live Advert Prompt Studio website
+title: "[Advert Studio] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Feedback is public. Remove private information from your report and screenshots.
+  - type: input
+    id: page
+    attributes:
+      label: Page or feature
+      placeholder: Poster styles, layout gallery or prompt generation
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the steps to reproduce the problem and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPadOS and Safari
