@@ -1,0 +1,22 @@
+name: Advert Prompt Studio improvement
+description: Suggest a change to the live Advert Prompt Studio website
+title: "[Advert Studio] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Feedback is public. Remove private information from your report and screenshots.
+  - type: input
+    id: page
+    attributes:
+      label: Page or feature
+      placeholder: Poster styles, layout gallery or prompt generation
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you improve?
+      description: Describe the change and what it would help you do.
+    validations:
+      required: true
